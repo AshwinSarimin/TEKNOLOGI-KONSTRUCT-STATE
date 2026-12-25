@@ -1,0 +1,13 @@
+apiVersion: platform.teknologi.io/v1alpha1
+kind: XNamespace
+metadata:
+  name: konstruct-test-dev-dev
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
+  labels:
+    kratix.io/promise-name: namespace
+    kratix.io/resource-name: konstruct-test-dev-dev-ns
+spec:
+  namespaceName: konstruct-test-dev-dev
+  environment: dev
+  networkVisibility: private
