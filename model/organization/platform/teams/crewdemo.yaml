@@ -1,0 +1,24 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: crewdemo
+  namespace: default
+  description: "Test team for the composer"
+  annotations:
+    backstage.io/kubernetes-id: crewdemo
+    teknologi.io/onboarding-request-uid: "95742f3e-6c15-4c90-9ec3-a32ba14c528b"
+    teknologi.io/onboarding-environment: "dev"
+    teknologi.io/onboarding-location: "westeurope"
+    teknologi.io/onboarding-namespace: "true"
+    teknologi.io/onboarding-keyvault: "true"
+    teknologi.io/onboarding-storage-account: "true"
+    teknologi.io/onboarding-resource-group: "true"
+    teknologi.io/onboarding-existing-resource-group: ""
+spec:
+  type: team
+  profile:
+    displayName: "Crew Demo"
+  parent: platform
+  children: []
+  members:
+    - "user:default/ashwin-sarimin"
