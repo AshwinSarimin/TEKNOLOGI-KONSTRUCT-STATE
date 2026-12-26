@@ -1,0 +1,11 @@
+apiVersion: platform.teknologi.io/v1alpha1
+kind: XResourceGroup
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
+  labels:
+    kratix.io/promise-name: resource-group
+    kratix.io/resource-name: crewdemo-dev-rg
+  name: teknologi-eur1-dev-crewdemo-rg
+spec:
+  location: westeurope
